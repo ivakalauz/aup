@@ -64,10 +64,12 @@ class Posudba(db.Model):
     datum_posudbe = db.Column(db.String(20), nullable=False)
     datum_povrata = db.Column(db.String(20), nullable=True)
 
-    # strani kljucevi
+
     clan_id = db.Column(db.Integer, db.ForeignKey("clanovi.id"), nullable=True)
     knjiga_id = db.Column(db.Integer, db.ForeignKey("knjige.id"), nullable=True)
 
+
+    knjiga = db.relationship("Knjiga", backref="posudbe", lazy=True)
     def to_dict(self):
         return {
             "id": self.id,

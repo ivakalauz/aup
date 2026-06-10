@@ -130,7 +130,6 @@ def uredi_autora(id):
     db.session.commit()
     return "Napravljene promjene"
 
-# ==================== CRUD RUTE ZA KNJIGE (kao za kolegije) ====================
 
 @app.route('/knjige', methods=['GET'])
 def knjige():
@@ -198,7 +197,7 @@ def uredi_knjigu(id):
     db.session.commit()
     return "Napravljene promjene"
 
-# ==================== CRUD RUTE ZA ČLANOVE ====================
+
 
 @app.route('/clanovi', methods=['GET'])
 def clanovi():
@@ -255,7 +254,6 @@ def uredi_clana(id):
     db.session.commit()
     return "Napravljene promjene"
 
-# ==================== CRUD RUTE ZA POSUDBE ====================
 
 @app.route('/posudbe', methods=['GET'])
 def posudbe():
